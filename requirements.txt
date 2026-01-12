@@ -1,0 +1,7 @@
+pymupdf
+numpy
+faiss-cpu
+sentence-transformers
+tqdm
+transformers
+torch
